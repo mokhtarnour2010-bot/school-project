@@ -1,3 +1,31 @@
-/* * {
+body, p, a, input, footer {
     font-family: 'Inter', sans-serif;
-} */
+}
+
+h1{
+    font-family: 'Orbitron', sans-serif;
+}
+
+h2{
+    font-family:'Space Grotesk' ,sans-serif;
+}
+
+nav {
+    font-family: 'Space Grotesk',sans-serif;
+}
+
+h3{
+font-family: 'Poppins', sans-serif;
+}
+
+button{
+    font-family: 'Poppins', sans-serif;
+}
+
+code{
+    font-family: 'JetBrains Mona', monospace;
+}
+
+pre{
+    font-family: 'JetBrains Mona', monospace;
+}
