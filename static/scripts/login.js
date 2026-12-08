@@ -1,7 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const form = document.getElementById("loginForm");
-  const username = document.getElementById("username");
-  const password = document.getElementById("password");
+  const form = document.getElementById("login-form");
+  const username = document.getElementById("login-username");
+  const password = document.getElementById("login-password");
   const message = document.getElementById("message");
 
   if (!form) return;
