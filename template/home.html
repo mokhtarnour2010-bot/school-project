@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الصفحة الئيسية</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Cairo:wght@400;500;600;700;800;900&family=Alexandria:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!--الحته اللي فوق-->
+    <header id="header">
+        <!--شريط تنقل-->
+        <nav class="nav-items" id="nav">
+            <div class="address-main"><h1>مشروع مدرسة</h1></div>
+            <!--التنقل نفسو-->
+            <div class="item-box" id="item-box"><div class="div-item"><a href="../index.html" class="item">الرئيسية</a></div></div>
+            <div class="item-box" id="item-box"><div class="div-item"><a href="templates/home.html#intro" class="item">محتوي رئيسي</a></div></div>
+            <div class="item-box" id="item-box"><div class="div-item"><a href="" class="item">ITEM</a></div></div>
+            <div class="item-box" id="item-box"><div class="div-item"><a href="" class="item">ITEM</a></div></div>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <!--الانترو بتاع مشروع-->
+        <section class="intro-one" id="intro-one">
+            <!--العنوان-->
+            <div class="address-one" id="address-one"><h1>المقدمة 1</h1></div>
+            <!--كتابه هنا-->
+            <div class="main-intro-section-one" id="main-intro-section-one">
+                <!--فقره نصيه-->
+                <div class="main-intro-section-div-one" id="main-intro-section-div-one">
+                    <p class="paragraph-one" id="paragraph-one">
+
+                    </p>
+                </div>
+                <!--فقره تانيه تضاف هنا-->
+            </div>
+        </section>
+
+        <section class="intro-two" id="intro-two">
+            <!--العنوان-->
+            <div class="address-two" id="address-two"><h1>المقدمة 2</h1></div>
+            <!--كتابه هنا-->
+            <div class="main-intro-section-two" id="main-intro-section-two">
+                <!--فقره نصيه-->
+                <div class="main-intro-section-div-two" id="main-intro-section-div-two">
+                    <p class="paragraph-two" id="paragraph-two">
+
+                    </p>
+                </div>
+                <!--فقره تانيه تضاف هنا-->
+            </div>
+        </section>
+
+
+    </main>
+
+</body>
+<!--متجيش جمبو هو متصلب-->
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</html>
